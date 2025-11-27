@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Framela Studio - Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="loading-screen">...</div>
+    <header>
+        <nav>
+            <div class="logo">FRAMELA STUDIO</div>
+            <ul>
+                <li><a href="index.html" class="neon-text">Home</a></li>
+                <li><a href="about.html" class="neon-text">About Me</a></li>
+                <li><a href="gallery.html" class="neon-text">Gallery</a></li>
+                <li><a href="contact.html" class="neon-text">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="gallery" class="content-section">
+        <h2 class="neon-text fade-in">Gallery & Portfolio</h2>
+        
+        <div class="masonry-grid fade-in delay-1">
+            <img src="parol.jpg" alt="Gallery Image 1" class="gallery-item" data-large="parol.jpg">
+            <img src="love.jpg" alt="Gallery Image 2" class="gallery-item" data-large="love.jpg">
+            <img src="cousin.jpg" alt="Gallery Image 3" class="gallery-item" data-large="cousin.jpg">
+            <img src="bride.jpg" alt="Gallery Image 4" class="gallery-item" data-large="bride.jpg">
+            <img src="child.jpg" alt="Gallery Image 4" class="gallery-item" data-large="child.jpg">
+            <img src="venue.jpg" alt="Gallery Image 4" class="gallery-item" data-large="venue.jpg">
+            <img src="path.jpg" alt="Gallery Image 4" class="gallery-item" data-large="path.jpg">
+            <img src="family.jpg" alt="Gallery Image 4" class="gallery-item" data-large="family.jpg">
+            <img src="buildings.jpg" alt="Gallery Image 4" class="gallery-item" data-large="buidling.jpg">
+            <img src="lights.jpg" alt="Gallery Image 4" class="gallery-item" data-large="lights.jpg">
+        </div>
+    </section>
+
+        <div id="gallery-modal" class="modal">
+        <span class="close-btn">&times;</span>
+        <div class="modal-content-wrapper">
+            <img class="modal-content" id="modal-image">
+            
+            <div class="like-container">
+                <span id="heartIcon" class="heart-icon empty" onclick="toggleLike(this)">
+                    &#9825; </span>
+                <p id="likeCount">0 Likes</p>
+            </div>
+            </div>
+    </div>
+        <script src="script.js"></script>
+</body>
+</html>
